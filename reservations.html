@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-image: url(https://png.pngtree.com/thumb_back/fw800/background/20231022/pngtree-black-abstract-design-textured-smoke-background-image_13649491.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+            
+        }
+        header {
+            background-color: whitesmoke;
+            color: Black;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+        nav a {
+            color: rgb(3, 3, 3);
+            text-decoration: none;
+        }
+        h1,h2{
+            text-align: center;
+        }
+        .section1{
+            width: 300px; 
+            padding: 2rem; 
+            border: 1px solid rgb(1, 0, 0); 
+            border-radius: 8px; 
+            box-shadow: 3px 3px rgb(71, 62, 62) ;
+            margin-top: auto;
+            background-color: white;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        button{
+            background-color: black;
+            color: white;
+            margin-left: 70px;
+            height: 40px;
+            width: 120px;
+            border-radius: 8px;
+        }
+        img{
+            height: 300px;
+            width: 300px;
+            margin: 300px;
+        }
+        .h1{
+            font-style: italic;font-family: 'Courier New', Courier, monospace;
+            font-size: 20px;
+            text-decoration:underline;
+            margin-left: 30%;
+            font-weight: bold;
+            background-color:gray;
+            border: 3px solid black;
+            border-radius: 10px;
+            height:auto;
+            width:800px;
+        }
+        h3{
+            text-decoration: underline;
+        }
+        h2{
+            color:whitesmoke;
+            font-size: 30px;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="restaurant.html">HOME</a></li>
+                <li><a href="menu.html">MENU</a></li>
+                <li><a href="reservations.html">RESERVATION</a></li>
+                <li><a href="location.html">LOCATION</a></li>
+            </ul>
+        </nav>
+        
+    </header>
+    <div class="h1">
+    <h1 style="text-align: center;">
+        RESERVATION
+    </h1>
+</div>
+    <h2>Please fill your form</h2> 
+       <section id="class">
+       <section class="section1">
+       <h3>Send Us a Message</h3>
+       <label for="name" style="font_weight: bold;">Name :</label><br>
+       <input type="text" id="name" name="name" placeholder="Your full name" style="width: 220px; padding: 0.5rem; margin-top: 0.5rem; "><br>
+       <label for="age" style="font_weight: bold;">Age :</label><br>
+       <input type="text" id="age" name="age" placeholder="Your age" style="width: 220px; padding: 0.5rem; margin-top: 0.5rem; "><br>
+       <label for="name" style="font_weight: bold;">Location:</label><br>
+       <input type="text" id="name" name="name" placeholder="Your Location" style="width: 220px; padding: 0.5rem; margin-top: 0.5rem; "><br>
+       <label for="name" style="font_weight: bold;">Restaurant Name :</label><br>
+       <input type="text" id="name" name="name" placeholder="Restaurant full name" style="width: 220px; padding: 0.5rem; margin-top: 0.5rem; "><br>
+       <label style="font-weight: bold;">How many Members?</label><br>
+       <input type="radio" id="q3c" name="q3" value="2">
+                <label for="q3c">2 persons</label><br>
+                <input type="radio" id="q3a" name="q3" value="3">
+                <label for="q3a">3 persons</label><br>
+                <input type="radio" id="q3b" name="q3" value="4">
+                <label for="q3b">4 persons</label><br>
+                <input type="radio" id="q3c" name="q3" value="5">
+                <label for="q3c">5 persons</label><br>
+                <input type="radio" id="q3c" name="q3" value="6">
+                <label for="q3c">6 persons</label><br>
+    <label for="Reservation Date" style="font_weight: bold;">Reservation Date:</label><br>
+    <input type="text" id="Reservation Date" name="Reservation Date" placeholder="dd-mm-yyyy" style="width: 220px; padding: 0.5rem; margin-top: 0.5rem; "><br><br>
+    <label for="Reservation Time" style="font_weight: bold;">Reservation Time:</label><br>
+    <input type="text" id="Reservation Time" name="Reservation Time" placeholder="Please mention" style="width: 220px; padding: 0.5rem; margin-top: 0.5rem; "><br><br>
+    <button onclick="">Submit</button>
+    </section>
+</body>
+</html>
